@@ -1,4 +1,4 @@
-# TikTok竞品分析与品牌对比
+# TikTok竞品分析与品牌对比 完整选项参数说明
 
 所有命令在技能根目录执行。stdout 是一份 JSON 信封，日志在 stderr。字段以 `assets/*.schema.json` 为准。
 
